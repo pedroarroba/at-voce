@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Até Você</title>
+    <meta name="description" content="A cada segundo, mais perto de você. Contando os dias até 23 de agosto de 2027." />
+    <meta name="theme-color" content="#FFFEFA" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" href="./icons/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Até Você" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="format-detection" content="telephone=no" />
+    <style>
+      html { background: #fffefa; }
+      #splash {
+        position: fixed; inset: 0; z-index: 50; display: grid; place-items: center;
+        background: #fffefa; transition: opacity .45s ease; pointer-events: none;
+      }
+      #splash img { width: 96px; height: 96px; border-radius: 22px; opacity: .92; }
+    </style>
+  </head>
+  <body>
+    <div id="splash" aria-hidden="true"><img src="./icons/icon-192.png" alt="" /></div>
+    <div id="root"></div>
+    <noscript>Ative o JavaScript para ver a contagem até você.</noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
